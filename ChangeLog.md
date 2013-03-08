@@ -1,7 +1,10 @@
-0.2.0
+0.1.5
 -----
-* (planning) refactoring API
-* (planning) using sshj
+* #18 supporting password prompts for sudo commands
+
+0.1.4
+-----
+* #14 retrying connection (added convention properties: `retryCount`, `retryWaitSec`)
 
 0.1.3
 -----
