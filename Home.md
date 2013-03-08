@@ -1,1 +1,1 @@
-* [Change Log](ChangeLog)
+* [Change Log](wiki/ChangeLog)
