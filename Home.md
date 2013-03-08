@@ -1,1 +1,1 @@
-Welcome to the gradle-ssh-plugin wiki!
+* [Change Log](ChangeLog)
