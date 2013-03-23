@@ -1,12 +1,12 @@
 v0.1.5
 ------
 Released on 2013-03-08
-* #18 supporting password prompts for sudo commands
+* #18 supporting password prompts for sudo commands (thanks to rundis)
 
 v0.1.4
 ------
 Released on 2013-03-07
-* #14 retrying connection (added convention properties: `retryCount`, `retryWaitSec`)
+* #14 added retrying connection
 
 v0.1.3
 ------
@@ -18,7 +18,7 @@ Released on 2012-12-16
 v0.1.2
 ------
 Released on 2012-11-29
-* #2 added passing options to JSch channel (for sudo)
+* #2 added passing options to JSch channel
 
 v0.1.1
 ------
