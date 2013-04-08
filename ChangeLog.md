@@ -1,3 +1,8 @@
+v0.1.6
+------
+Released on 2013-04-08
+* #17 changed execute() and executeSudo() method to return command output
+
 v0.1.5
 ------
 Released on 2013-03-08
