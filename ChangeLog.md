@@ -1,3 +1,8 @@
+v0.1.7
+------
+Preparing release
+* #26 providing a passphrase for private keys (thanks to @n3utrino and @rundis)
+
 v0.1.6
 ------
 Released on 2013-04-08
@@ -6,7 +11,7 @@ Released on 2013-04-08
 v0.1.5
 ------
 Released on 2013-03-08
-* #18 supporting password prompts for sudo commands (thanks to rundis)
+* #18 supporting password prompts for sudo commands (thanks to @rundis)
 
 v0.1.4
 ------
