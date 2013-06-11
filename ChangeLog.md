@@ -1,6 +1,6 @@
 v0.1.7
 ------
-Preparing release
+Released on 2013-06-11
 * #26 providing a passphrase for private keys (thanks to @n3utrino and @rundis)
 
 v0.1.6
