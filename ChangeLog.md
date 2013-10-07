@@ -1,3 +1,9 @@
+v0.1.8
+------
+Released on 2013-10-03
+* #29 added log level parameters to suppress command output (thanks to @zippy1978)
+* fixed scanning range of filtering password and checking authentication failure in sudo execution
+
 v0.1.7
 ------
 Released on 2013-06-11
