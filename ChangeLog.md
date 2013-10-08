@@ -1,3 +1,9 @@
+v0.1.9
+------
+(in progress)
+* #34 Fixed executeBackground() to check exit status of the command
+* Some refactoring: fixed inspection warnings and improved type safety
+
 v0.1.8
 ------
 Released on 2013-10-03
