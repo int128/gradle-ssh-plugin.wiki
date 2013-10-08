@@ -1,3 +1,8 @@
+v0.1.10
+-------
+(in future)
+* Adding deferred/promise support for concurrent operations
+
 v0.1.9
 ------
 (in progress)
