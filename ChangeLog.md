@@ -7,7 +7,9 @@ v0.1.9
 ------
 (in progress)
 * #34 Fixed executeBackground() to check exit status of the command
-* Some refactoring: fixed inspection warnings and improved type safety
+* #35 Fixed execute() returns wrong value if output contains no line separator
+* Refactoring: Fixed inspection warnings and improved type safety
+* Refactoring: Added some tests using SSH server
 
 v0.1.8
 ------
