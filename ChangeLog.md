@@ -8,8 +8,8 @@ v0.1.9
 (in progress)
 * #34 Fixed executeBackground() to check exit status of the command
 * #35 Fixed execute() returns wrong value if output contains no line separator
-* #38 Reduced interval time of loop waiting for pending channels
-* #39 Added charset encoding support for command execution
+* #36 Reduced interval time of loop waiting for pending channels
+* #37 Added charset encoding support for command execution
 * Refactoring: Fixed inspection warnings and improved type safety
 * Refactoring: Added integration tests using SSH server
 
