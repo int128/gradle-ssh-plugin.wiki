@@ -5,11 +5,12 @@ v0.1.10
 
 v0.1.9
 ------
-(in progress)
+(scheduled on 2013-10-16)
 * #34 Fixed executeBackground() to check exit status of the command
 * #35 Fixed execute() returns wrong value if output contains no line separator
 * #36 Reduced interval time of loop waiting for pending channels
 * #37 Added charset encoding support for command execution
+* #38 Use each class loggers instead of project logger
 * Refactoring: Fixed code inspection warnings and improved type safety
 * Refactoring: Added integration tests using SSH server
 
