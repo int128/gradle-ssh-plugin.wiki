@@ -5,7 +5,7 @@ v0.1.10
 
 v0.1.9
 ------
-(scheduled on 2013-10-16)
+Released on 2013-10-18
 * Bug fix
  * #34 Fixed executeBackground() to check exit status of the command
  * #35 Fixed execute() returns wrong value if output contains no line separator
