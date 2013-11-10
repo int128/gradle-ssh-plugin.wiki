@@ -1,7 +1,8 @@
-v0.2.1
-------
-(planning)
-* Adding deferred/promise support for concurrent operations
+v0.1.10
+-------
+Released on 2013-11-10
+* Bug fix
+ * #41 File transfer operation causes java.lang.AssertionError after execution
 
 v0.1.9
 ------
