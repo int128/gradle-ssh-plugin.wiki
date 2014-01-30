@@ -5,13 +5,13 @@ Migration guide for known_hosts
 Specification
 -------------
 
-* v0.2.2 spec
+* v0.2.2 or past
   * Default
     * does not work due to host key checking
   * Always need to specify `config('StrictHostKeyChecking', 'no')`
     * strict host key checking = no
     * known hosts = none
-* v0.2.3 spec
+* v0.2.3
   * Default
     * strict host key checking = yes
     * known hosts = `~/.ssh/known_hosts`
@@ -24,4 +24,4 @@ Specification
   * Specify `config('StrictHostKeyChecking', 'no')` for backward compatibility
     * strict host key checking = no
     * known hosts = null
-
+* v0.3.0
