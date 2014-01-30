@@ -1,5 +1,3 @@
-Migration guide for known_hosts
-===============================
 
 
 Specification
