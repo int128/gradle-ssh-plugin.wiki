@@ -23,10 +23,10 @@ ssh {
 }
 ```
 
-### Deprecated
-Remove `config('StrictHostKeyChecking', 'no')` in global settings.
+### `config()` has been deprecated
+`config()` will be no longer supported in v0.3.0.
 
-`config()` in global settings will be no longer supported in v0.3.0.
+Remove `config(StrictHostKeyChecking: 'no')` from global settings.
 
 
 Specification
