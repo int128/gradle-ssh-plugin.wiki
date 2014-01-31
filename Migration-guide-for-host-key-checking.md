@@ -3,30 +3,27 @@ from v0.2.2 to v0.2.3
 
 Default behavior of host key checking has been changed since v0.2.3.
 
-### Strict host key checking
-Strict host key checking is **enabled** by default.
+### `knownHosts` property has been introduced
+By default, strict host key checking is enabled with known-hosts file `~/.ssh/known_hosts`.
 
-It can be turned off by following setting:
-```groovy
-ssh {
-  knownHosts = null
-}
-```
-
-### Known-hosts file
-`~/.ssh/known_hosts` (in home directory of execute user) is used by default.
-
-Known-hosts file can be specified by following setting:
+Known-hosts file can be specified by `knownHosts` property, e.g.:
 ```groovy
 ssh {
   knownHosts = file('my_known_hosts')
 }
 ```
 
+To turn off strict host key checking, set `knownHosts` property to null:
+```groovy
+ssh {
+  knownHosts = null
+}
+```
+
 ### `config()` has been deprecated
 `config()` will be no longer supported in v0.3.0.
 
-Remove `config(StrictHostKeyChecking: 'no')` from global settings.
+Remove `config(StrictHostKeyChecking: 'no')` from global settings. Do not specify `StrictHostKeyChecking` config and `knownHosts` property together.
 
 
 Specification
