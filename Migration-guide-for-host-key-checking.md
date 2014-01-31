@@ -13,10 +13,10 @@ ssh {
 }
 ```
 
-To turn off strict host key checking, set `knownHosts` property to null:
+To turn off strict host key checking, set `knownHosts` property to:
 ```groovy
 ssh {
-  knownHosts = null
+  knownHosts = acceptAnyHosts
 }
 ```
 
