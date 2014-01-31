@@ -1,7 +1,7 @@
 from v0.2.2 to v0.2.3
 ---------------------
 
-Default behavior of host key checking has been changed since v0.2.3.
+Since v0.2.3, strict host key checking is available.
 
 ### `knownHosts` property has been introduced
 By default, strict host key checking is enabled with known-hosts file `~/.ssh/known_hosts`.
