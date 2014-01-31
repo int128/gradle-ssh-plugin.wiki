@@ -14,7 +14,9 @@ ssh {
 ```
 
 ### Known-hosts file
-`~/.ssh/known_hosts` (`~` means home directory of execute user) is used by default. Known-hosts file can be specified by following setting:
+`~/.ssh/known_hosts` (in home directory of execute user) is used by default.
+
+Known-hosts file can be specified by following setting:
 ```groovy
 ssh {
   knownHosts = file('my_known_hosts')
@@ -22,9 +24,9 @@ ssh {
 ```
 
 ### Deprecated
-`config()` in global settings will be no longer supported in v0.3.0.
+Remove `config('StrictHostKeyChecking', 'no')` in global settings.
 
-Please remove `config('StrictHostKeyChecking', 'no')` in global settings.
+`config()` in global settings will be no longer supported in v0.3.0.
 
 
 Specification
