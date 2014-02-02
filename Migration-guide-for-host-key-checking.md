@@ -16,7 +16,7 @@ ssh {
 To turn off strict host key checking, set `knownHosts` property to:
 ```groovy
 ssh {
-  knownHosts = acceptAnyHosts
+  knownHosts = allowAnyHosts
 }
 ```
 
@@ -42,7 +42,7 @@ Specification
   * Specify `knownHosts = file('my_known_hosts')` to use custom known_hosts
     * jsch strict host key checking = yes
     * jsch known hosts = `my_known_hosts`
-  * Specify `knownHosts = null` to turn off host key checking
+  * Specify `knownHosts = allowAnyHosts` to turn off host key checking
     * jsch strict host key checking = no
     * jsch known hosts = null
   * Specify `config('StrictHostKeyChecking', 'no')` for backward compatibility
@@ -55,6 +55,6 @@ Specification
   * Specify `knownHosts = file('my_known_hosts')` to use custom known_hosts
     * jsch strict host key checking = yes
     * jsch known hosts = my_known_hosts
-  * Specify `knownHosts = null` to turn off host key checking
+  * Specify `knownHosts = allowAnyHosts` to turn off host key checking
     * jsch strict host key checking = no
     * jsch known hosts = null
