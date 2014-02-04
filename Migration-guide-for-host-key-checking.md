@@ -21,9 +21,7 @@ ssh {
 ```
 
 ### `config()` has been deprecated
-`config()` will be no longer supported in v0.3.0.
-
-Remove `config(StrictHostKeyChecking: 'no')` from global settings. Do not specify `StrictHostKeyChecking` config and `knownHosts` property together.
+Please remove `config(StrictHostKeyChecking: 'no')` from your global settings. `config()` will be no longer supported in v0.3.0.
 
 
 Specification
