@@ -1,5 +1,5 @@
 * [FAQ](wiki/FAQ)
 
-Specification and related documents
------------------------------------
+Guide
+-----
 * [Migration guide for host key checking](wiki/Migration-guide-for-host-key-checking)
