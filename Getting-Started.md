@@ -1,6 +1,3 @@
-Getting Started
----------------
-
 ### Prerequisite
 * Java 6 or later
 * Internet connection
