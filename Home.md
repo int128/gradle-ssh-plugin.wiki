@@ -19,7 +19,7 @@ Run Gradle.
 ```
 ./gradlew exampleTask
 ```
-Gradle will show platform version of your remote host.
+Platform version of your remote host will be shown
 
 
 Guide
