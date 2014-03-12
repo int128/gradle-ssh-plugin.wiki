@@ -1,6 +1,7 @@
 A remote host can be accessed through one or more gateways.
 
-** Through a gateway
+Through a gateway
+-----------------
 ```groovy
 remotes {
   gw01 {
@@ -16,7 +17,8 @@ remotes {
 ```
 
 
-** Through two-hop gateways
+Through two-hop gateways
+------------------------
 ```groovy
 remotes {
   frontgw01 {
