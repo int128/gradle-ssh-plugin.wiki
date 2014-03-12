@@ -1,12 +1,6 @@
 Getting Started
 ---------------
 
-### Prerequisite
-* Java 6 or later
-* Internet connection
-* Remote host running SSH server
-
-### Just 3 steps
 Clone the [project template](https://github.com/int128/gradle-ssh).
 ```
 git clone git@github.com:int128/gradle-ssh.git
@@ -28,9 +22,10 @@ Run Gradle.
 Gradle will show platform version of your remote host.
 
 
-Furthermore
------------
+Guide
+-----
 * [FAQ](wiki/FAQ)
+* [Access through gateways](wiki/Access-through-gateways)
 * [Migration guide for host key checking](wiki/Migration-guide-for-host-key-checking)
 
 
