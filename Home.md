@@ -9,8 +9,8 @@ Edit build.gradle to fit your remote host.
 ```groovy
 remotes {
     localhost {
-        host = 'localhost'
-        user = System.properties['user.name']
+        host = '192.168.1.100'
+        user = 'jenkins'
         identity = file("${System.properties['user.home']}/.ssh/id_rsa")
     }
 }
