@@ -18,7 +18,7 @@ A task is an aggregate of sessions.
 The task will do in execution phase:
 
 1. Establish a connection for each session.
-2. Execute the closure for each session.
+2. Execute the closure for each established session.
 
 ### Session
 A session consists of the remote host and a closure. Sessions are created by a task in evaluation phase.
