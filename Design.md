@@ -16,6 +16,7 @@ A remote hosts container is an aggregate of remote hosts. Containers are managed
 ### Task
 A task is an aggregate of sessions.
 The task will do in execution phase:
+
 1. Establish a connection for each session.
 2. Execute the closure for each session.
 
