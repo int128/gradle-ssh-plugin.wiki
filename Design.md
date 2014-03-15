@@ -11,11 +11,11 @@ A remote host has following properties:
 Remote hosts are created by the remote hosts container.
 
 ### Remote hosts container
-A Gradle project has a remote hosts container. A remote hosts container is an aggregate of remote hosts.
+A remote hosts container is an aggregate of remote hosts. Containers are managed by Gradle.
 
 ### Task
-A task accepts one or more sessions in evaluation phase.
-The task will establish a connection to the remote host and execute the closure in execution phase.
+A task is an aggregate of sessions.
+The task will establish a connection to the remote host and execute the closure for each session in execution phase.
 
 ### Session
 A session consists of the remote host and a closure. Sessions are created by a task in evaluation phase.
