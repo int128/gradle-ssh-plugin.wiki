@@ -16,11 +16,20 @@ Specification changes
 New version will share same code base between the plugin and the standalone library (groovy-ssh).
 So it introduces the new API which is available on both.
 
+Older API is still available in v0.4.0 but will be removed in future release.
+
 ### project.ssh becomes the service
 
+`project.ssh` was global settings before v0.4.0, but will be the service since v0.4.0.
+
 ```groovy
+ssh.settings {
+  // apply global settings here
+}
+
 task testTask1 << {
   ssh.run {
+    // execute sessions here
   }
 }
 ```
