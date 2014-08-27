@@ -1,37 +1,4 @@
-Getting Started
----------------
-
-Clone the [project template](https://github.com/int128/gradle-ssh).
-```
-git clone git@github.com:int128/gradle-ssh.git
-```
-Edit build.gradle to fit your remote host.
-```groovy
-remotes {
-    localhost {
-        host = '192.168.1.100'
-        user = 'jenkins'
-        identity = file("${System.properties['user.home']}/.ssh/id_rsa")
-    }
-}
-```
-Run Gradle.
-```
-./gradlew exampleTask
-```
-Platform version of your remote host will be shown
-
-
-Guide
------
-* [FAQ](wiki/FAQ)
+Misc documents
+--------------
 * [Access through gateways](wiki/Access-through-gateways)
 * [Migration guide for host key checking](wiki/Migration-guide-for-host-key-checking)
-
-
-Build report
-------------
-Branch master:
-* [Unit tests and integration tests](http://int128.github.io/gradle-ssh-plugin-doc/build/master/reports/tests)
-* [Acceptance tests](https://github.com/int128/gradle-ssh-plugin-doc/blob/gh-pages/build/master/reports/acceptance-test.log)
-* [GroovyDoc](http://int128.github.io/gradle-ssh-plugin-doc/build/master/docs/groovydoc)
