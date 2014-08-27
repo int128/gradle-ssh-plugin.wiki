@@ -16,6 +16,15 @@ Specification changes
 New version will share same code base between the plugin and the standalone library (groovy-ssh).
 So it introduces the new API which is available on both.
 
+### project.ssh becomes the service
+
+```groovy
+task testTask1 << {
+  ssh.run {
+  }
+}
+```
+
 ### The ssh task has been deprecated
 
 Before v0.4.0
