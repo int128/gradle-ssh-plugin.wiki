@@ -10,7 +10,7 @@ Deprecated API is still available but will be removed in future.
 
 ### Use `ssh.settings` for global settings
 
-Deprecated API
+Deprecated
 
 ```groovy
 ssh {
@@ -18,7 +18,7 @@ ssh {
 }
 ```
 
-New API
+New
 
 ```groovy
 ssh.settings {
@@ -28,7 +28,7 @@ ssh.settings {
 
 ### Use `ssh.run` instead of SshTask or sshexec
 
-Deprecated API (SshTask)
+Deprecated (SshTask)
 
 ```groovy
 task testTask1(type: SshTask) {
@@ -43,7 +43,7 @@ task testTask1(type: SshTask) {
 }
 ```
 
-Deprecated API (sshexec)
+Deprecated (sshexec)
 
 ```groovy
 task testTask1 << {
@@ -60,7 +60,7 @@ task testTask1 << {
 }
 ```
 
-New API
+New
 
 ```groovy
 task testTask1 << {
