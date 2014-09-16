@@ -1,96 +1,76 @@
-Upcoming version 0.4.0 will contain drastic changes.
-
-
-Environment changes
--------------------
-
-New version will be based on Gradle 2.0 and Groovy 2.3.2.
+New version will be based on Gradle 2.x and Groovy 2.3.x.
 It improves performance and stability.
-
-Note that v0.3.10 can be run on Gradle 2.0 and keep the compatibility.
 
 
 Specification changes
 ---------------------
 
-New version will share same code base between the plugin and the standalone library (groovy-ssh).
-So it introduces the new API which is available on both.
+New version depends on `groovy-ssh` library and introduces the new API.
+Deprecated API is still available but will be removed in future.
 
-Older API is still available in v0.4.0 but will be removed in future release.
+### Use `ssh.settings` for global settings
 
-### project.ssh becomes the service
+Deprecated API
 
-`project.ssh` was global settings before v0.4.0, but will be the service since v0.4.0.
+```groovy
+ssh {
+  // apply global settings here
+}
+```
+
+New API
 
 ```groovy
 ssh.settings {
   // apply global settings here
 }
-
-task testTask1 << {
-  ssh.run {
-    // execute sessions here
-  }
-}
 ```
 
-### The ssh task has been deprecated
+### Use `ssh.run` instead of SshTask or sshexec
 
-Before v0.4.0
+Deprecated API (SshTask)
 
 ```groovy
 task testTask1(type: SshTask) {
   ssh {
+    // apply task specific settings here
     dryRun = true
   }
   session(remotes.webServer) {
+    // describe operations here
     execute 'ls'
   }
 }
 ```
 
-Since v0.4.0
-
-```groovy
-task testTask1 << {
-  ssh.run {
-    settings {
-      dryRun = true
-    }
-    session(remotes.webServer) {
-      execute 'ls'
-    }
-  }
-}
-```
-
-
-### sshexec has been deprecated
-
-Before v0.4.0
+Deprecated API (sshexec)
 
 ```groovy
 task testTask1 << {
   sshexec {
     ssh {
+      // apply one-time settings here
       dryRun = true
     }
     session(remotes.webServer) {
+      // describe operations here
       execute 'ls'
     }
   }
 }
 ```
 
-Since v0.4.0
+New API
 
 ```groovy
 task testTask1 << {
   ssh.run {
     settings {
+      // apply one-time settings here
       dryRun = true
     }
-    session(remotes.webServer) {
+    session(ssh.remotes.webServer) {
+      // describe operations here
       execute 'ls'
     }
   }
